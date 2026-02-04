@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Hitung Sampel Slovin</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>PROGRAM</h2>
+    <h2>Menghitung Jumlah Sampel</h2>
+    <p class="subtitle">Rumus Slovin</p>
+
+    <label>Jumlah Populasi (N)</label>
+    <input type="number" id="populasi" placeholder="Masukkan jumlah populasi">
+
+    <label>Tingkat Kesalahan</label>
+    <select id="error">
+        <option value="0.02">2%</option>
+        <option value="0.05">5%</option>
+        <option value="0.07">7%</option>
+    </select>
+
+    <button onclick="hitungSlovin()">Hitung Sampel</button>
+
+    <div class="hasil-box">
+        <p id="hasil">Hasil</p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
